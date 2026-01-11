@@ -45,7 +45,7 @@ const finalizeResult = (rating: Rating, suggestions: Suggestions): ResultObject[
     {
       Name: 'Providing Web Pages',
       Message:
-        'You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a GitHub repository. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">See More.</a>\n\nIt\'s important to provide a webpage if your repository is especially a library. You can use gitbook or similar tools to documante your project or provide a demo of how it works.',
+        'You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a GitHub repository. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">See More.</a>\n\nIt\'s important to provide a webpage if your repository is especially a library. You can use gitbook or similar tools to document your project or provide a demo of how it works.',
       Score: rating.webpageRating,
     },
   ];
